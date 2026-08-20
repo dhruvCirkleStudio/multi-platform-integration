@@ -1,0 +1,19 @@
+const EventEmitter = require('events');
+
+class DomainEventEmitter extends EventEmitter {}
+
+const domainEvents = new DomainEventEmitter();
+
+const EVENT_TYPES = {
+  ORDER_CREATED: 'ORDER_CREATED',
+  ORDER_STATUS_CHANGED: 'ORDER_STATUS_CHANGED',
+  WHATSAPP_MESSAGE_RECEIVED: 'WHATSAPP_MESSAGE_RECEIVED',
+  WHATSAPP_MESSAGE_STATUS: 'WHATSAPP_MESSAGE_STATUS',
+  CONVERSATION_UPDATED: 'CONVERSATION_UPDATED',
+  BOT_HANDOFF_TRIGGERED: 'BOT_HANDOFF_TRIGGERED'
+};
+
+module.exports = {
+  domainEvents,
+  EVENT_TYPES
+};
